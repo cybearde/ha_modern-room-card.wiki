@@ -123,7 +123,7 @@ overridden through `card_styles`:
 card_styles:
   --modern-room-card-compact-padding: 8px
   --modern-room-card-compact-entity-gap: -8px
-  --modern-room-card-compact-entity-top: -12px
+  --modern-room-card-compact-entity-top: -4px
   --modern-room-card-compact-entity-inline-offset: -2px
   --modern-room-card-compact-row-icon-top: 4px
   --modern-room-card-compact-row-icon-inline-offset: -2px
