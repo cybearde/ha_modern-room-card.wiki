@@ -4,7 +4,7 @@
 
 - Node.js 20 or newer
 - npm
-- Docker Compose for the optional Home Assistant test instance
+- A development Home Assistant installation for optional live integration tests
 
 ## Install and verify
 
@@ -26,20 +26,14 @@ HA_STORAGE_STATE=/absolute/path/to/ha-auth.json npm run e2e -- tests/e2e/card.sp
 Keep the Playwright storage-state file outside Git. Live tests intentionally fail with setup guidance when the state
 file is missing, so a skipped run cannot be mistaken for verified integration coverage.
 
-## Local Home Assistant
+## Live Home Assistant testing
 
-The reusable test environment is maintained in the sibling `ha_testing` project. From this repository:
+Build the distribution bundle and make it available to a development Home Assistant installation as a JavaScript
+module resource. When updating the bundle, change the resource URL query string or clear the browser cache before
+reloading the dashboard. This prevents stale assets from masking source changes or showing old visual-editor values.
 
-```bash
-npm run dev:up
-npm run dev:deploy
-npm run dev:logs
-npm run dev:down
-```
-
-`npm run dev:deploy` builds `dist/modern-room-card.js`, updates the Home Assistant resource URL with a content-derived
-cache key, and restarts the Home Assistant container. Reload the dashboard afterward. This avoids stale dashboard
-assets masking source changes or showing old visual-editor values.
+Capture an authenticated Playwright storage state outside the repository and pass its absolute path through
+`HA_STORAGE_STATE`. The configured `HA_URL` defaults to `http://localhost:8123` and can be overridden.
 
 ## Other commands
 
