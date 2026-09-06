@@ -6,7 +6,7 @@ existing card and choose **Edit**.
 ## Sections
 
 - **Main entity**: entity, icon, title, visibility, and state-aware icon color
-- **Info entities**: compact header entities and their display settings
+- **Info entities**: compact header entities, including the option to show an icon instead of the value
 - **Rows**: aligned content rows, entities, custom names, empty slots, and nested cards
 - **Appearance**: transition mode and conditional rules
 - **Layout and sizing**: default/compact layout, title size, wrapping, and content scale
