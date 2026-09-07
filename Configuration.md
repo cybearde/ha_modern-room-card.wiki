@@ -130,8 +130,7 @@ card_styles:
   --modern-room-card-compact-main-width: 32px
 ```
 
-The older `--modern-room-card-compact-entity-left` and `--modern-room-card-compact-row-icon-left` variables remain
-fallback aliases. Prefer the logical `*-inline-offset` names because they mirror correctly in RTL layouts.
 
-`title_size` affects title typography independently. `content_size` scales icons, labels, states, and placeholders.
-Advanced configurations can override `--modern-room-card-title-size` and `--modern-room-card-content-scale`.
+`title_size` affects title typography independently. 
+
+`content_size` scales icons, labels, states, and placeholders.
